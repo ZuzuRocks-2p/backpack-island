@@ -1,0 +1,13 @@
+{
+  "name": "backpack-island",
+  "version": "1.0.0",
+  "description": "A Backpack on an Island - multiplayer supernatural survival game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  }
+}
